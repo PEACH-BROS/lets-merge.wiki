@@ -1,1 +1,2 @@
-(Vue에서 Tailwind 사용하기)[tailwindInstallOnVue]
+- Vue
+  - [Vue에서 Tailwind 사용하기](tailwindInstallOnVue)
