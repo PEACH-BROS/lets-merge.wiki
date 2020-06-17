@@ -1,2 +1,4 @@
 - Vue
   - [Vue에서 Tailwind 사용하기](tailwindInstallOnVue)
+- 회고록
+  - [0.0.1 회고](https://github.com/PEACH-BROS/lets-merge/wiki/%5B2020.06.17%5D-0.0.1-%ED%9A%8C%EA%B3%A0)
