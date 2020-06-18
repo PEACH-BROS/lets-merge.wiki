@@ -30,7 +30,7 @@ project root dir 에서 npx tailwind init --full
 tailwind.config.js 에 원하는 플러그인,테마 등 추가 가능
 
 ```javascript
-// postcss.config.js
+// /postcss.config.js
 
 const autoprefixer = require('autoprefixer')
 const tailwindcss = require('tailwindcss')
