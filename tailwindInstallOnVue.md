@@ -6,7 +6,7 @@ vue create project
 
 cd project
 
-npm install tailwind
+npm install tailwindcss
 
 ```css
 /* src/assets/style/tailwind.css */
