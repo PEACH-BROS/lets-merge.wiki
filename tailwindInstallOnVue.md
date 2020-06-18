@@ -2,14 +2,18 @@
 
 ## 순서
 
-vue create project
+### 프로젝트 생성
+vue 프로젝트 만들기 (vue-cli 버전3 이상)
+vue create [project 이름]
 
-cd project
+cd [project 이름]
 
+### tailwindcss 설치 및 적용
+tailwindcss 설치
 npm install tailwindcss
 
 ```css
-/* src/assets/style/tailwind.css */
+/* src/assets/css/tailwind.css */
 
 @tailwind base;
 
@@ -22,7 +26,7 @@ npm install tailwindcss
 // src/main.js
 
 ...
-import "./assets/css/tailwind.css";
+import "@/assets/css/tailwind.css";
 ...
 ```
 
