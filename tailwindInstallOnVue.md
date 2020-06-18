@@ -26,7 +26,7 @@ import "./assets/css/tailwind.css";
 ...
 ```
 
-project root dir 에서 npx tailwind init --full  
+project root dir 에서 npx tailwindcss init --full  
 tailwind.config.js 에 원하는 플러그인,테마 등 추가 가능
 
 ```javascript
