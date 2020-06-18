@@ -2,3 +2,5 @@
   - [Vue에서 Tailwind 사용하기](tailwindInstallOnVue)
 - 회고록
   - [0.0.1 회고](https://github.com/PEACH-BROS/lets-merge/wiki/%5B2020.06.17%5D-0.0.1-%ED%9A%8C%EA%B3%A0)
+- 이슈
+  - [Jackson LocalDateTime 직렬화, 역직렬화 이슈](https://github.com/PEACH-BROS/lets-merge/wiki/Jackson-LocalDateTime-%EC%A7%81%EB%A0%AC%ED%99%94,-%EC%97%AD%EC%A7%81%EB%A0%AC%ED%99%94-%EC%9D%B4%EC%8A%88)
