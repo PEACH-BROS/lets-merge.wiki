@@ -1,5 +1,6 @@
 - Vue
   - [Vue에서 Tailwind 사용하기](tailwindInstallOnVue)
+  - [gradle build 과정에 node install & build 먼저 실행하기](https://github.com/PEACH-BROS/lets-merge/wiki/gradle-build-%EA%B3%BC%EC%A0%95%EC%97%90-node-install-&-build-%EB%A8%BC%EC%A0%80-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
 - 회고록
   - [0.0.1 회고](https://github.com/PEACH-BROS/lets-merge/wiki/%5B2020.06.17%5D-0.0.1-%ED%9A%8C%EA%B3%A0)
 - 이슈
